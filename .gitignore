@@ -1,4 +1,11 @@
-# El libro se descarga al ejecutar Desafio_2.ipynb
+# Datos que descargan los notebooks al ejecutarse
 sherlock_holmes.txt
+spa-eng.zip
+spa-eng/
+gloveembedding.pkl
+
+# Modelos guardados durante el entrenamiento (Desafíos 3 y 4)
+*.keras
+modelos_d4/
 
 .ipynb_checkpoints/
